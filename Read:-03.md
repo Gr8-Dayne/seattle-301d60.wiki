@@ -1,3 +1,7 @@
+## Flexbox link:
+
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
 # Handlebars
 
 The following is example code on how Handlebars might be used within HTML and JavaScript.
