@@ -22,6 +22,7 @@ v12.13.0`
 git version 2.17.0`
 
 `$ git clone https://github.com/heroku/node-js-getting-started.git`
+
 `$ cd node-js-getting-started`
 
 `$ heroku create
